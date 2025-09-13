@@ -6,3 +6,9 @@ body{
 header{
     color: red;
 }
+
+/* section  */
+section{
+    
+    font-family: 'Courier New', Courier, monospace;
+}
